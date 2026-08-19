@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Contact & Technical Assessment — NEXAWARE Logistics</title>
+  <meta name="description" content="Connect with NEXAWARE's principal warehouse automation and supply chain engineers. Request a facility throughput analysis or live demo.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <div class="bg-grid-overlay"></div>
+  <div class="bg-radial-glow"></div>
+  <div class="scroll-progress-bar"></div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="NEXAWARE Home">
+        <svg class="brand-icon-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="18,3 33,10.5 33,25.5 18,33 3,25.5 3,10.5" stroke="#27D3E8" stroke-width="2.2" fill="rgba(39, 211, 232, 0.12)" />
+          <polyline points="18,3 18,33" stroke="#27D3E8" stroke-width="1.6" stroke-dasharray="2 2" />
+          <circle cx="18" cy="18" r="4.5" fill="#B7F34A" />
+        </svg>
+        <span class="brand-name">NEXAWARE</span>
+        <div class="nav-status">
+          <span class="status-dot"></span>
+          <span>INTAKE DESK ONLINE</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="solutions.html" class="nav-link">Solutions</a>
+        <a href="technology.html" class="nav-link">Technology</a>
+        <a href="operations.html" class="nav-link">Operations</a>
+        <a href="insights.html" class="nav-link">Insights</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#assessment-section" class="btn btn-primary">
+          <span>Get Started</span>
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.166 10h11.668m-4.168-4.167L15.834 10l-4.168 4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Navigation Menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fullscreen Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-header">
+        <span class="tech-badge lime">
+          <span class="status-dot"></span>
+          SYSTEMS ONLINE // NEXAOS™ v4.8
+        </span>
+      </div>
+
+      <ul class="mobile-nav-links">
+        <li>
+          <a href="index.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+            <span>Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="solutions.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M3 9h18M9 21V9"/>
+            </svg>
+            <span>Solutions</span>
+          </a>
+        </li>
+        <li>
+          <a href="technology.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="4" y="4" width="16" height="16" rx="2"/>
+              <rect x="9" y="9" width="6" height="6"/>
+              <line x1="9" y1="1" x2="9" y2="4"/>
+              <line x1="15" y1="1" x2="15" y2="4"/>
+              <line x1="9" y1="20" x2="9" y2="23"/>
+              <line x1="15" y1="20" x2="15" y2="23"/>
+              <line x1="20" y1="9" x2="23" y2="9"/>
+              <line x1="20" y1="14" x2="23" y2="14"/>
+              <line x1="1" y1="9" x2="4" y2="9"/>
+              <line x1="1" y1="14" x2="4" y2="14"/>
+            </svg>
+            <span>Technology</span>
+          </a>
+        </li>
+        <li>
+          <a href="operations.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>Operations</span>
+          </a>
+        </li>
+        <li>
+          <a href="insights.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+            <span>Insights</span>
+          </a>
+        </li>
+        <li>
+          <a href="contact.html" class="mobile-nav-link active">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>Contact</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="mobile-nav-footer">
+        <button class="btn btn-lime" data-open-modal style="width: 100%;">
+          <span>Get Started / Assessment</span>
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.166 10h11.668m-4.168-4.167L15.834 10l-4.168 4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan); margin-top: 4px;">
+          24/7 PRIORITY DISPATCH: 1-888-NEXA-OPS
+        </div>
+
+        <div class="social-links" style="margin-top: 4px;">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="X">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M20 4l-6.768 6.768"/>
+            </svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="site-main">
+
+    <!-- Inner Hero with Corporate Headquarters Backdrop -->
+    <section class="inner-hero">
+      <div class="section-bg-image">
+        <img src="assets/img/contact-ai-bg.jpg" alt="NEXAWARE Corporate Engineering Headquarters">
+      </div>
+      <div class="section-container">
+        <div class="inner-hero-content">
+          <div class="section-eyebrow-box">
+            <span class="tech-badge lime">
+              <span class="status-dot"></span>
+              24/7 TECHNICAL ENGAGEMENT
+            </span>
+          </div>
+          <h1 class="page-title">
+            Connect With Principal<br>
+            Logistics Engineers.
+          </h1>
+          <p class="page-subtitle">
+            Whether you are planning a new automated greenfield facility or upgrading an existing brownfield warehouse with robotic AMRs, our solution architects are ready to assist.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Assessment Form & Contact Info Section -->
+    <section class="section-container" style="padding-bottom: 80px;" id="assessment-section">
+      
+      <div class="hero-grid" style="align-items: start;">
+        
+        <!-- Left: Interactive Form -->
+        <div class="estimator-card" style="margin: 0;">
+          <div class="section-eyebrow-box">
+            <span class="tech-label">FACILITY TELEMETRY INTAKE</span>
+          </div>
+          <h2 style="font-size: 1.6rem; margin-bottom: 16px;">Request Solution Blueprint & Quote</h2>
+          
+          <form id="mainContactForm">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px;">
+              <div class="form-group">
+                <label class="form-label" for="cName">Full Name</label>
+                <input type="text" id="cName" class="form-input" placeholder="e.g. David Vance" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cEmail">Work Email</label>
+                <input type="email" id="cEmail" class="form-input" placeholder="d.vance@logistics.com" required>
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px;">
+              <div class="form-group">
+                <label class="form-label" for="cCompany">Company / Enterprise</label>
+                <input type="text" id="cCompany" class="form-input" placeholder="e.g. Nexus Global Supply" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cPhone">Phone Number</label>
+                <input type="tel" id="cPhone" class="form-input" placeholder="+1 (555) 019-2834">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cFootprint">Facility Footprint (Sq. Ft.)</label>
+              <select id="cFootprint" class="form-select">
+                <option value="under50k">Under 50,000 sq. ft. (Micro Fulfillment)</option>
+                <option value="50k-200k" selected>50,000 – 200,000 sq. ft. (Regional Hub)</option>
+                <option value="200k-500k">200,000 – 500,000 sq. ft. (Primary Distribution)</option>
+                <option value="500k+">500,000+ sq. ft. (Autonomous Mega Terminal)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cSolutions">Primary Technology Architecture</label>
+              <select id="cSolutions" class="form-select">
+                <option value="asrs">High-Bay Automated Storage (ASRS)</option>
+                <option value="amr">Autonomous Mobile Robot (AMR) Fleets</option>
+                <option value="wms">NexaOS™ Cloud WMS / WCS Platform</option>
+                <option value="coldchain">Precision Cold Chain Cryo Automation</option>
+                <option value="hybrid">Full Turnkey Greenfield Facility</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cNotes">Project Requirements & Timeline</label>
+              <textarea id="cNotes" class="form-textarea" rows="3" placeholder="Describe SKU count, peak daily order velocity, or target launch date..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-lime" style="width: 100%; margin-top: 10px;">
+              <span>Transmit Engineering Request</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4.166 10h11.668m-4.168-4.167L15.834 10l-4.168 4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Global Directory & Regional Hub Photos -->
+        <div style="display: flex; flex-direction: column; gap: 20px;" id="offices">
+          
+          <!-- Americas -->
+          <div class="telemetry-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: row; align-items: stretch;">
+            <div style="width: 130px; min-width: 130px; height: 100%;">
+              <img src="assets/img/contact-americas-hq.jpg" alt="Americas HQ" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+              <div class="tech-badge lime" style="align-self: flex-start;">AMERICAS HQ</div>
+              <h3 style="font-size: 1.1rem;">San Francisco & Silicon Valley</h3>
+              <p style="color: var(--text-muted); font-size: 0.8rem;">100 Innovation Way, Suite 400, CA 94107</p>
+              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan);">
+                TEL: +1 (800) 555-NEXA | sf-ops@nexaware.io
+              </div>
+            </div>
+          </div>
+
+          <!-- EMEA -->
+          <div class="telemetry-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: row; align-items: stretch;">
+            <div style="width: 130px; min-width: 130px; height: 100%;">
+              <img src="assets/img/contact-emea-hq.jpg" alt="EMEA HQ" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+              <div class="tech-badge" style="align-self: flex-start;">EMEA HQ</div>
+              <h3 style="font-size: 1.1rem;">Rotterdam Intermodal Port</h3>
+              <p style="color: var(--text-muted); font-size: 0.8rem;">Havenmeesterlaan 42, 3011 WN Rotterdam</p>
+              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-lime);">
+                TEL: +31 10 555 9820 | emea-ops@nexaware.io
+              </div>
+            </div>
+          </div>
+
+          <!-- APAC -->
+          <div class="telemetry-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: row; align-items: stretch;">
+            <div style="width: 130px; min-width: 130px; height: 100%;">
+              <img src="assets/img/contact-apac-hq.jpg" alt="APAC Logistics Center" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+              <div class="tech-badge lime" style="align-self: flex-start;">APAC HUB</div>
+              <h3 style="font-size: 1.1rem;">Singapore Changi Corridor</h3>
+              <p style="color: var(--text-muted); font-size: 0.8rem;">8 Aviation Park Road, Singapore 498708</p>
+              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan);">
+                TEL: +65 6789 1234 | apac-ops@nexaware.io
+              </div>
+            </div>
+          </div>
+
+          <!-- Priority Hotline -->
+          <div class="telemetry-card" style="background: rgba(39, 211, 232, 0.08); border-color: var(--border-highlight); flex-direction: column; align-items: start; gap: 6px;">
+            <span class="tech-label lime">24/7 PRIORITY DISPATCH HOTLINE</span>
+            <div style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--text-white);">
+              1-888-NEXA-OPS
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.82rem;">
+              Direct emergency line for active tier-1 automated facility operations and SCADA monitoring centers.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="section-container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo">
+            <svg class="brand-icon-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="18,3 33,10.5 33,25.5 18,33 3,25.5 3,10.5" stroke="#27D3E8" stroke-width="2.2" fill="rgba(39, 211, 232, 0.12)" />
+              <circle cx="18" cy="18" r="4" fill="#B7F34A" />
+            </svg>
+            <span class="brand-name">NEXAWARE</span>
+          </a>
+          <p class="footer-brand-desc">
+            Smart Warehouse & Supply Chain Solutions. Orchestrating the next generation of global autonomous logistics.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <div class="footer-col-title">Platform</div>
+          <ul class="footer-links-list">
+            <li><a href="solutions.html" class="footer-link">Solutions Overview</a></li>
+            <li><a href="technology.html" class="footer-link">NexaOS™ Platform</a></li>
+            <li><a href="solutions.html#asrs" class="footer-link">Automated ASRS</a></li>
+            <li><a href="solutions.html#robotics" class="footer-link">Robotic Fleets</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <div class="footer-col-title">Network & Intel</div>
+          <ul class="footer-links-list">
+            <li><a href="operations.html" class="footer-link">Global Facilities (32 Hubs)</a></li>
+            <li><a href="insights.html" class="footer-link">Whitepapers & Benchmarks</a></li>
+            <li><a href="insights.html#case-studies" class="footer-link">Customer Case Studies</a></li>
+            <li><a href="operations.html#sustainability" class="footer-link">Carbon Neutral Logistics</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <div class="footer-col-title">Contact & Support</div>
+          <ul class="footer-links-list">
+            <li><a href="contact.html" class="footer-link">Request Consultation</a></li>
+            <li><a href="contact.html#offices" class="footer-link">Global Directory</a></li>
+            <li><a href="contact.html" class="footer-link">24/7 Ops Dispatch</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 NexaWare Technologies Inc. All rights reserved.</div>
+        <div class="social-links">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M20 4l-6.768 6.768"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.querySelector('#mainContactForm');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const submitBtn = form.querySelector('button[type="submit"]');
+        submitBtn.textContent = 'Synchronizing Request...';
+        submitBtn.disabled = true;
+        setTimeout(() => {
+          form.innerHTML = `
+            <div style="text-align: center; padding: 30px 10px;">
+              <div style="width: 64px; height: 64px; background: rgba(183, 243, 74, 0.15); border: 1px solid var(--accent-lime); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: var(--accent-lime); font-size: 1.8rem;">✓</div>
+              <h3 style="margin-bottom: 8px; font-family: var(--font-display);">Inquiry Ingested into NexaOS™</h3>
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;">Our Principal Logistics Architects will analyze your parameters and provide a tailored automation blueprint within 2 business hours.</p>
+            </div>
+          `;
+        }, 1200);
+      });
+    }
+  </script>
+
+</body>
+</html>

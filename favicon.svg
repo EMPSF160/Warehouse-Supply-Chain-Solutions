@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B1117"/>
+  <!-- Hexagon Outer Boundary -->
+  <polygon points="32,8 54,20 54,44 32,56 10,44 10,20" stroke="#27D3E8" stroke-width="3.5" fill="rgba(39, 211, 232, 0.12)"/>
+  <!-- Internal Connectivity Vectors -->
+  <line x1="32" y1="8" x2="32" y2="56" stroke="#27D3E8" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <line x1="10" y1="20" x2="54" y2="44" stroke="#27D3E8" stroke-width="1.5" opacity="0.6"/>
+  <line x1="10" y1="44" x2="54" y2="20" stroke="#27D3E8" stroke-width="1.5" opacity="0.6"/>
+  <!-- Glowing Center Node -->
+  <circle cx="32" cy="32" r="7" fill="#B7F34A" filter="drop-shadow(0 0 6px #B7F34A)"/>
+  <!-- Corner Data Points -->
+  <circle cx="32" cy="8" r="2.5" fill="#27D3E8"/>
+  <circle cx="54" cy="20" r="2.5" fill="#27D3E8"/>
+  <circle cx="54" cy="44" r="2.5" fill="#27D3E8"/>
+  <circle cx="32" cy="56" r="2.5" fill="#27D3E8"/>
+  <circle cx="10" cy="44" r="2.5" fill="#27D3E8"/>
+  <circle cx="10" cy="20" r="2.5" fill="#27D3E8"/>
+</svg>

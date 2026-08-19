@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Technology — NEXAWARE Logistics Intelligence Engine</title>
+  <meta name="description" content="NexaOS™ is an enterprise logistics intelligence engine powered by edge IoT telemetry, predictive AI slotting, and autonomous robotics coordination.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <div class="bg-grid-overlay"></div>
+  <div class="bg-radial-glow"></div>
+  <div class="scroll-progress-bar"></div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="NEXAWARE Home">
+        <svg class="brand-icon-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="18,3 33,10.5 33,25.5 18,33 3,25.5 3,10.5" stroke="#27D3E8" stroke-width="2.2" fill="rgba(39, 211, 232, 0.12)" />
+          <polyline points="18,3 18,33" stroke="#27D3E8" stroke-width="1.6" stroke-dasharray="2 2" />
+          <circle cx="18" cy="18" r="4.5" fill="#B7F34A" />
+        </svg>
+        <span class="brand-name">NEXAWARE</span>
+        <div class="nav-status">
+          <span class="status-dot"></span>
+          <span>NEXAOS™ KERNEL v4.8 ONLINE</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="solutions.html" class="nav-link">Solutions</a>
+        <a href="technology.html" class="nav-link active">Technology</a>
+        <a href="operations.html" class="nav-link">Operations</a>
+        <a href="insights.html" class="nav-link">Insights</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary" data-open-modal>
+          <span>Get Started</span>
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.166 10h11.668m-4.168-4.167L15.834 10l-4.168 4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Navigation Menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fullscreen Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-header">
+        <span class="tech-badge lime">
+          <span class="status-dot"></span>
+          SYSTEMS ONLINE // NEXAOS™ v4.8
+        </span>
+      </div>
+
+      <ul class="mobile-nav-links">
+        <li>
+          <a href="index.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+            <span>Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="solutions.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M3 9h18M9 21V9"/>
+            </svg>
+            <span>Solutions</span>
+          </a>
+        </li>
+        <li>
+          <a href="technology.html" class="mobile-nav-link active">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="4" y="4" width="16" height="16" rx="2"/>
+              <rect x="9" y="9" width="6" height="6"/>
+              <line x1="9" y1="1" x2="9" y2="4"/>
+              <line x1="15" y1="1" x2="15" y2="4"/>
+              <line x1="9" y1="20" x2="9" y2="23"/>
+              <line x1="15" y1="20" x2="15" y2="23"/>
+              <line x1="20" y1="9" x2="23" y2="9"/>
+              <line x1="20" y1="14" x2="23" y2="14"/>
+              <line x1="1" y1="9" x2="4" y2="9"/>
+              <line x1="1" y1="14" x2="4" y2="14"/>
+            </svg>
+            <span>Technology</span>
+          </a>
+        </li>
+        <li>
+          <a href="operations.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>Operations</span>
+          </a>
+        </li>
+        <li>
+          <a href="insights.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+            <span>Insights</span>
+          </a>
+        </li>
+        <li>
+          <a href="contact.html" class="mobile-nav-link">
+            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>Contact</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="mobile-nav-footer">
+        <button class="btn btn-lime" data-open-modal style="width: 100%;">
+          <span>Get Started / Assessment</span>
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.166 10h11.668m-4.168-4.167L15.834 10l-4.168 4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan); margin-top: 4px;">
+          24/7 PRIORITY DISPATCH: 1-888-NEXA-OPS
+        </div>
+
+        <div class="social-links" style="margin-top: 4px;">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="X">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M20 4l-6.768 6.768"/>
+            </svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="site-main">
+
+    <!-- Inner Hero with Edge Cloud Backdrop -->
+    <section class="inner-hero">
+      <div class="section-bg-image">
+        <img src="assets/img/technology-ai-bg.jpg" alt="Autonomous Edge Cloud and Telemetry">
+      </div>
+      <div class="section-container">
+        <div class="inner-hero-content">
+          <div class="section-eyebrow-box">
+            <span class="tech-badge">
+              <span class="status-dot"></span>
+              NEXAOS™ PLATFORM ARCHITECTURE
+            </span>
+          </div>
+          <h1 class="page-title">
+            The Neural Engine for<br>
+            Autonomous Supply Chains.
+          </h1>
+          <p class="page-subtitle">
+            A distributed industrial operating system combining sub-millisecond edge sensor telemetry, neural slotting models, and multi-robot fleet orchestration.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Pillars Grid with Visual Mockups -->
+    <section class="section-container" style="padding-bottom: 80px;">
+      
+      <div class="tech-stack-grid">
+        
+        <!-- Pillar 01 -->
+        <div class="tech-box-card">
+          <div class="tech-box-img">
+            <img src="assets/img/tech-edge-sensor.jpg" alt="Real-Time IoT Sensor Grid">
+          </div>
+          <div class="tech-box-body">
+            <div class="tech-badge lime">EDGE TELEMETRY</div>
+            <h2 style="font-size: 1.3rem;">Real-Time IoT Sensor Grid</h2>
+            <p style="color: var(--text-muted); font-size: 0.92rem;">
+              Continuous environmental monitoring, vibration analysis on high-speed conveyors, and ultra-wideband (UWB) tracking providing sub-5cm spatial awareness across millions of sq. ft.
+            </p>
+            <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan);">
+              LATENCY: &lt;4ms | UWB: ±3.2cm | PACKETS/S: 1.42M
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 02 -->
+        <div class="tech-box-card">
+          <div class="tech-box-img">
+            <img src="assets/img/technology-iot-grid.jpg" alt="Predictive AI Slotting Engine">
+          </div>
+          <div class="tech-box-body">
+            <div class="tech-badge">NEURAL CORE</div>
+            <h2 style="font-size: 1.3rem;">Predictive AI Slotting Engine</h2>
+            <p style="color: var(--text-muted); font-size: 0.92rem;">
+              Dynamic neural networks evaluate historical order velocity, weather forecasts, and supplier lead times to continuously re-slot fast-moving SKUs closer to packing lanes during off-peak hours.
+            </p>
+            <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-lime);">
+              MODEL: Transformer-v3 | TRAVEL REDUCTION: 44.8%
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 03 -->
+        <div class="tech-box-card">
+          <div class="tech-box-img">
+            <img src="assets/img/tech-vision-ai-picking.jpg" alt="Computer Vision Piece Picking">
+          </div>
+          <div class="tech-box-body">
+            <div class="tech-badge lime">VISION AI</div>
+            <h2 style="font-size: 1.3rem;">3D Computer Vision Picking</h2>
+            <p style="color: var(--text-muted); font-size: 0.92rem;">
+              Stereoscopic neural vision cameras and deep learning point-cloud segmentation enabling articulated robotic arms to grasp random, fragile, and polybag items with sub-millimeter precision.
+            </p>
+            <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan);">
+              PICK_RATE: 1,800/HR | GRIP_SUCCESS: 99.96%
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 04 -->
+        <div class="tech-box-card">
+          <div class="tech-box-img">
+            <img src="assets/img/tech-drone-cycle-count.jpg" alt="Autonomous Drone Cycle Counting">
+          </div>
+          <div class="tech-box-body">
+            <div class="tech-badge">AERIAL SCAN</div>
+            <h2 style="font-size: 1.3rem;">Autonomous Drone Inventory Audits</h2>
+            <p style="color: var(--text-muted); font-size: 0.92rem;">
+              Indoor autonomous micro-drones scanning high-bay pallet barcodes and optical RFID tags off-hours, providing complete 100% warehouse inventory reconciliation in under 3 hours.
+            </p>
+            <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-lime);">
+              SCAN_SPEED: 8,000 PALLETS/HR | ZERO MAN-LIFTS
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 05 -->
+        <div class="tech-box-card">
+          <div class="tech-box-img">
+            <img src="assets/img/automation-conveyor-hd.jpg" alt="High Speed Conveyor Automation">
+          </div>
+          <div class="tech-box-body">
+            <div class="tech-badge lime">SCADA & PLC</div>
+            <h2 style="font-size: 1.3rem;">High-Speed Conveyor Kinematics</h2>
+            <p style="color: var(--text-muted); font-size: 0.92rem;">
+              Dynamic speed-matching variable frequency drives (VFD) and intelligent roller zero-pressure accumulation preventing package jams and reducing energy draw by 38% across sorting lines.
+            </p>
+            <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan);">
+              ENERGY_SAVINGS: 38% | JAM_RATE: 0.001%
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 06 -->
+        <div class="tech-box-card">
+          <div class="tech-box-img">
+            <img src="assets/img/technology-robotics-arm.jpg" alt="Multi-Vendor AMR Fleet Coordination">
+          </div>
+          <div class="tech-box-body">
+            <div class="tech-badge">FLEET MANAGER</div>
+            <h2 style="font-size: 1.3rem;">VDA 5050 Universal Fleet Layer</h2>
+            <p style="color: var(--text-muted); font-size: 0.92rem;">
+              Vendor-agnostic robot control layer unifying AGVs, AMRs, automated tuggers, and robotic lift trucks into a single cooperative traffic grid with automatic dynamic opportunity charging.
+            </p>
+            <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-lime);">
+              PROTOCOL: VDA 5050 / ROS2 | FLEET_CAP: 1,000+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Live Interactive Telemetry Console Simulator -->
+      <div class="dashboard-box" style="margin-top: 20px;">
+        <div class="dashboard-header">
+          <div class="dashboard-title">
+            <span class="status-dot"></span>
+            <span>NexaOS™ Kernel Stream & API Explorer</span>
+          </div>
+          <span class="tech-badge lime">LIVE FEED ACTIVE</span>
+        </div>
+
+        <div style="background: #060a0e; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 18px; font-family: var(--font-mono); font-size: 0.8rem; color: #a4b8c9; line-height: 1.7; overflow-x: auto;">
+          <span style="color: var(--accent-cyan);">// POST /v2/telemetry/facility/dispatch-wave</span><br>
+          {<br>
+          &nbsp;&nbsp;<span style="color: var(--accent-lime);">"facility_id"</span>: "WH-US-PACIFIC-04",<br>
+          &nbsp;&nbsp;<span style="color: var(--accent-lime);">"active_amr_units"</span>: 64,<br>
+          &nbsp;&nbsp;<span style="color: var(--accent-lime);">"bay_matrix_utilization"</span>: 0.942,<br>
+          &nbsp;&nbsp;<span style="color: var(--accent-lime);">"wave_picking_mode"</span>: "HIGH_VELOCITY_PARALLEL",<br>
+          &nbsp;&nbsp;<span style="color: var(--accent-lime);">"asrs_crane_telemetry"</span>: { "crane_01": "OPTIMAL", "crane_02": "OPTIMAL" },<br>
+          &nbsp;&nbsp;<span style="color: var(--accent-lime);">"estimated_dispatch_window"</span>: "42_SECONDS"<br>
+          }
+        </div>
+
+        <div style="text-align: center; margin-top: 24px;">
+          <a href="contact.html" class="btn btn-primary" data-open-modal>
+            <span>Request API Developer Documentation</span>
+            <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.166 10h11.668m-4.168-4.167L15.834 10l-4.168 4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="section-container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo">
+            <svg class="brand-icon-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="18,3 33,10.5 33,25.5 18,33 3,25.5 3,10.5" stroke="#27D3E8" stroke-width="2.2" fill="rgba(39, 211, 232, 0.12)" />
+              <circle cx="18" cy="18" r="4" fill="#B7F34A" />
+            </svg>
+            <span class="brand-name">NEXAWARE</span>
+          </a>
+          <p class="footer-brand-desc">
+            Smart Warehouse & Supply Chain Solutions. Orchestrating the next generation of global autonomous logistics.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <div class="footer-col-title">Platform</div>
+          <ul class="footer-links-list">
+            <li><a href="solutions.html" class="footer-link">Solutions Overview</a></li>
+            <li><a href="technology.html" class="footer-link">NexaOS™ Platform</a></li>
+            <li><a href="solutions.html#asrs" class="footer-link">Automated ASRS</a></li>
+            <li><a href="solutions.html#robotics" class="footer-link">Robotic Fleets</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <div class="footer-col-title">Network & Intel</div>
+          <ul class="footer-links-list">
+            <li><a href="operations.html" class="footer-link">Global Facilities (32 Hubs)</a></li>
+            <li><a href="insights.html" class="footer-link">Whitepapers & Benchmarks</a></li>
+            <li><a href="insights.html#case-studies" class="footer-link">Customer Case Studies</a></li>
+            <li><a href="operations.html#sustainability" class="footer-link">Carbon Neutral Logistics</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <div class="footer-col-title">Contact & Support</div>
+          <ul class="footer-links-list">
+            <li><a href="contact.html" class="footer-link">Request Consultation</a></li>
+            <li><a href="contact.html#offices" class="footer-link">Global Directory</a></li>
+            <li><a href="contact.html" class="footer-link">24/7 Ops Dispatch</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 NexaWare Technologies Inc. All rights reserved.</div>
+        <div class="social-links">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M20 4l-6.768 6.768"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Popup -->
+  <div class="modal-backdrop" id="contactModal">
+    <div class="modal-window">
+      <button class="modal-close-btn" aria-label="Close Modal">&times;</button>
+      <div class="section-eyebrow-box">
+        <span class="tech-label lime">ENTERPRISE TELEMETRY INTAKE</span>
+      </div>
+      <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 8px;">Request Technical Assessment</h3>
+      <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">
+        Connect with our principal logistics engineers to analyze your facility throughput and automated slotting ROI.
+      </p>
+
+      <form id="assessmentForm">
+        <div class="form-group">
+          <label class="form-label" for="fullName">Full Name</label>
+          <input type="text" id="fullName" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="workEmail">Work Email</label>
+          <input type="email" id="workEmail" class="form-input" placeholder="s.jenkins@enterprise.com" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="facilitySize">Total Facility Footprint (Sq. Ft.)</label>
+          <select id="facilitySize" class="form-select">
+            <option value="50k">Under 50,000 sq. ft.</option>
+            <option value="150k" selected>50,000 – 200,000 sq. ft.</option>
+            <option value="500k">200,000 – 500,000 sq. ft.</option>
+            <option value="1m+">500,000+ sq. ft. (Mega Hub)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+          <span>Submit Operational Parameters</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
