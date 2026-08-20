@@ -61,6 +61,13 @@
 
   <!-- Fullscreen Mobile Navigation Drawer -->
   <div class="mobile-nav-drawer" id="mobileDrawer">
+    <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close Navigation Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+
     <div class="mobile-drawer-inner">
       <div class="mobile-drawer-header">
         <span class="tech-badge lime">
@@ -70,78 +77,21 @@
       </div>
 
       <ul class="mobile-nav-links">
-        <li>
-          <a href="index.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-              <polyline points="9 22 9 12 15 12 15 22"/>
-            </svg>
-            <span>Home</span>
-          </a>
-        </li>
-        <li>
-          <a href="solutions.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="3" y="3" width="18" height="18" rx="2"/>
-              <path d="M3 9h18M9 21V9"/>
-            </svg>
-            <span>Solutions</span>
-          </a>
-        </li>
-        <li>
-          <a href="technology.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="4" y="4" width="16" height="16" rx="2"/>
-              <rect x="9" y="9" width="6" height="6"/>
-              <line x1="9" y1="1" x2="9" y2="4"/>
-              <line x1="15" y1="1" x2="15" y2="4"/>
-              <line x1="9" y1="20" x2="9" y2="23"/>
-              <line x1="15" y1="20" x2="15" y2="23"/>
-              <line x1="20" y1="9" x2="23" y2="9"/>
-              <line x1="20" y1="14" x2="23" y2="14"/>
-              <line x1="1" y1="9" x2="4" y2="9"/>
-              <line x1="1" y1="14" x2="4" y2="14"/>
-            </svg>
-            <span>Technology</span>
-          </a>
-        </li>
-        <li>
-          <a href="operations.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10"/>
-              <line x1="2" y1="12" x2="22" y2="12"/>
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-            </svg>
-            <span>Operations</span>
-          </a>
-        </li>
-        <li>
-          <a href="insights.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="18" y1="20" x2="18" y2="10"/>
-              <line x1="12" y1="20" x2="12" y2="4"/>
-              <line x1="6" y1="20" x2="6" y2="14"/>
-            </svg>
-            <span>Insights</span>
-          </a>
-        </li>
-        <li>
-          <a href="contact.html" class="mobile-nav-link active">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-            <span>Contact</span>
-          </a>
-        </li>
+        <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="solutions.html" class="mobile-nav-link">Solutions</a></li>
+        <li><a href="technology.html" class="mobile-nav-link">Technology</a></li>
+        <li><a href="operations.html" class="mobile-nav-link">Operations</a></li>
+        <li><a href="insights.html" class="mobile-nav-link">Insights</a></li>
+        <li><a href="contact.html" class="mobile-nav-link active">Contact</a></li>
       </ul>
 
       <div class="mobile-nav-footer">
-        <button class="btn btn-lime" data-open-modal style="width: 100%;">
-          <span>Get Started / Assessment</span>
+        <a href="contact.html" class="btn btn-primary" data-open-modal style="width: 100%;">
+          <span>Get Started</span>
           <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M4.166 10h11.668m-4.168-4.167L15.834 10l-4.168 4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
-        </button>
+        </a>
 
         <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan); margin-top: 4px;">
           24/7 PRIORITY DISPATCH: 1-888-NEXA-OPS
@@ -198,12 +148,12 @@
     </section>
 
     <!-- Assessment Form & Contact Info Section -->
-    <section class="section-container" style="padding-bottom: 80px;" id="assessment-section">
+    <section class="section-container" style="padding-top: 40px; padding-bottom: 60px;" id="assessment-section">
       
-      <div class="hero-grid" style="align-items: start;">
+      <div class="contact-grid">
         
         <!-- Left: Interactive Form -->
-        <div class="estimator-card" style="margin: 0;">
+        <div class="estimator-card" style="margin: 0; width: 100%;">
           <div class="section-eyebrow-box">
             <span class="tech-label">FACILITY TELEMETRY INTAKE</span>
           </div>
@@ -268,57 +218,63 @@
         </div>
 
         <!-- Right: Global Directory & Regional Hub Photos -->
-        <div style="display: flex; flex-direction: column; gap: 20px;" id="offices">
+        <div style="display: flex; flex-direction: column; gap: 18px;" id="offices">
           
           <!-- Americas -->
-          <div class="telemetry-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: row; align-items: stretch;">
-            <div style="width: 130px; min-width: 130px; height: 100%;">
-              <img src="assets/img/contact-americas-hq.jpg" alt="Americas HQ" style="width: 100%; height: 100%; object-fit: cover;">
+          <div class="contact-office-card">
+            <div class="contact-office-img">
+              <img src="assets/img/contact-americas-hq.jpg" alt="Americas HQ">
             </div>
-            <div style="padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+            <div class="contact-office-body">
               <div class="tech-badge lime" style="align-self: flex-start;">AMERICAS HQ</div>
-              <h3 style="font-size: 1.1rem;">San Francisco & Silicon Valley</h3>
-              <p style="color: var(--text-muted); font-size: 0.8rem;">100 Innovation Way, Suite 400, CA 94107</p>
-              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan);">
-                TEL: +1 (800) 555-NEXA | sf-ops@nexaware.io
+              <h3 style="font-size: 1.1rem; color: var(--text-white);">San Francisco & Silicon Valley</h3>
+              <p style="color: var(--text-muted); font-size: 0.82rem;">100 Innovation Way, Suite 400, CA 94107</p>
+              <div class="contact-info-mono">
+                <span>TEL: +1 (800) 555-NEXA</span>
+                <span style="opacity: 0.5;">|</span>
+                <span>sf-ops@nexaware.io</span>
               </div>
             </div>
           </div>
 
           <!-- EMEA -->
-          <div class="telemetry-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: row; align-items: stretch;">
-            <div style="width: 130px; min-width: 130px; height: 100%;">
-              <img src="assets/img/contact-emea-hq.jpg" alt="EMEA HQ" style="width: 100%; height: 100%; object-fit: cover;">
+          <div class="contact-office-card">
+            <div class="contact-office-img">
+              <img src="assets/img/contact-emea-hq.jpg" alt="EMEA HQ">
             </div>
-            <div style="padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+            <div class="contact-office-body">
               <div class="tech-badge" style="align-self: flex-start;">EMEA HQ</div>
-              <h3 style="font-size: 1.1rem;">Rotterdam Intermodal Port</h3>
-              <p style="color: var(--text-muted); font-size: 0.8rem;">Havenmeesterlaan 42, 3011 WN Rotterdam</p>
-              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-lime);">
-                TEL: +31 10 555 9820 | emea-ops@nexaware.io
+              <h3 style="font-size: 1.1rem; color: var(--text-white);">Rotterdam Intermodal Port</h3>
+              <p style="color: var(--text-muted); font-size: 0.82rem;">Havenmeesterlaan 42, 3011 WN Rotterdam</p>
+              <div class="contact-info-mono" style="color: var(--accent-lime);">
+                <span>TEL: +31 10 555 9820</span>
+                <span style="opacity: 0.5;">|</span>
+                <span>emea-ops@nexaware.io</span>
               </div>
             </div>
           </div>
 
           <!-- APAC -->
-          <div class="telemetry-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: row; align-items: stretch;">
-            <div style="width: 130px; min-width: 130px; height: 100%;">
-              <img src="assets/img/contact-apac-hq.jpg" alt="APAC Logistics Center" style="width: 100%; height: 100%; object-fit: cover;">
+          <div class="contact-office-card">
+            <div class="contact-office-img">
+              <img src="assets/img/contact-apac-hq.jpg" alt="APAC Logistics Center">
             </div>
-            <div style="padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+            <div class="contact-office-body">
               <div class="tech-badge lime" style="align-self: flex-start;">APAC HUB</div>
-              <h3 style="font-size: 1.1rem;">Singapore Changi Corridor</h3>
-              <p style="color: var(--text-muted); font-size: 0.8rem;">8 Aviation Park Road, Singapore 498708</p>
-              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan);">
-                TEL: +65 6789 1234 | apac-ops@nexaware.io
+              <h3 style="font-size: 1.1rem; color: var(--text-white);">Singapore Changi Corridor</h3>
+              <p style="color: var(--text-muted); font-size: 0.82rem;">8 Aviation Park Road, Singapore 498708</p>
+              <div class="contact-info-mono">
+                <span>TEL: +65 6789 1234</span>
+                <span style="opacity: 0.5;">|</span>
+                <span>apac-ops@nexaware.io</span>
               </div>
             </div>
           </div>
 
           <!-- Priority Hotline -->
-          <div class="telemetry-card" style="background: rgba(39, 211, 232, 0.08); border-color: var(--border-highlight); flex-direction: column; align-items: start; gap: 6px;">
+          <div class="telemetry-card" style="background: rgba(39, 211, 232, 0.08); border-color: var(--border-highlight); flex-direction: column; align-items: start; gap: 6px; padding: 18px 20px;">
             <span class="tech-label lime">24/7 PRIORITY DISPATCH HOTLINE</span>
-            <div style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--text-white);">
+            <div style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: var(--text-white);">
               1-888-NEXA-OPS
             </div>
             <p style="color: var(--text-muted); font-size: 0.82rem;">
@@ -332,9 +288,145 @@
 
     </section>
 
+    <!-- Real Google Maps Interactive Global Network Section -->
+    <section class="section-container map-section-wrapper" id="network-map">
+      <div class="map-card-box">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+          <div>
+            <span class="tech-label lime">LIVE GOOGLE MAPS TELEMETRY</span>
+            <h2 style="font-size: 1.6rem; margin-top: 4px;">Global Engineering & Node Facilities</h2>
+          </div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <button type="button" class="btn btn-secondary map-toggle-btn active" style="padding: 6px 14px; font-size: 0.78rem;" data-map-src="https://maps.google.com/maps?q=100+Innovation+Way,+San+Francisco,+CA+94107&t=&z=14&ie=UTF8&iwloc=&output=embed">San Francisco HQ</button>
+            <button type="button" class="btn btn-secondary map-toggle-btn" style="padding: 6px 14px; font-size: 0.78rem;" data-map-src="https://maps.google.com/maps?q=Havenmeesterlaan+42,+3011+WN+Rotterdam&t=&z=14&ie=UTF8&iwloc=&output=embed">Rotterdam Port</button>
+            <button type="button" class="btn btn-secondary map-toggle-btn" style="padding: 6px 14px; font-size: 0.78rem;" data-map-src="https://maps.google.com/maps?q=8+Aviation+Park+Road,+Singapore+498708&t=&z=14&ie=UTF8&iwloc=&output=embed">Singapore Hub</button>
+          </div>
+        </div>
+
+        <div style="border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-subtle); position: relative; background: #060a0f;">
+          <iframe 
+            id="googleMapIframe"
+            class="google-map-frame" 
+            src="https://maps.google.com/maps?q=100+Innovation+Way,+San+Francisco,+CA+94107&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+            allowfullscreen="" 
+            loading="lazy" 
+            title="Global Hub Locations"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions (FAQ) Accordion -->
+    <section class="section-container faq-section-wrapper" id="faq-section">
+      <div class="faq-header">
+        <div class="section-eyebrow-box">
+          <span class="tech-label lime">TECHNICAL FAQ</span>
+        </div>
+        <h2 style="font-size: clamp(1.8rem, 3.5vw, 2.6rem); margin-top: 6px;">Frequently Asked Questions</h2>
+        <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 8px;">
+          Common architectural and operational questions regarding NexaOS™ integration, robotics coordination, and deployment timelines.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <div class="faq-item active">
+          <button class="faq-question" aria-expanded="true">
+            <span>What is the typical deployment timeline for NexaOS™?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Cloud-native NexaOS™ WMS/WCS software integrations typically deploy within 4–6 weeks using our pre-built ERP connectors (SAP, Oracle, NetSuite). Full-scale physical hardware and AMR fleet commissioning ranges from 8–14 weeks depending on facility footprint.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can NexaOS™ coordinate AMRs from multiple different robot manufacturers?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. NexaOS™ features a native VDA 5050 and ROS2-compliant Universal Fleet Management layer. You can mix and match sorting AMRs, heavy pallet tuggers, and autonomous forklifts from different vendors on a single synchronized traffic map.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How does NexaOS™ handle brownfield facility retrofits?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>We specialize in non-disruptive brownfield retrofits. Using digital twin SCADA simulation, we model and validate robotic conveyor bypasses and AMR traffic in virtual space, enabling zero-downtime cutovers during scheduled off-peak maintenance windows.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What SLA guarantees are provided with 24/7 Priority Ops Dispatch?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Tier-1 enterprise agreements include a 99.99% system platform uptime SLA, sub-15 minute live SCADA engineering response, and automated edge-telemetry health checks with dynamic failover clustering across all 32 global nodes.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Are temperature telemetry sensors compatible with pharma and cold-chain compliance?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. Our cryogenic and cold-chain monitoring suite complies with FDA 21 CFR Part 11 and EU GDP standards, providing immutable cryptographic audit logs with sub-second thermal alarm triggers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Connection & Direct Channels -->
+    <section class="section-container" style="text-align: center; padding-bottom: 60px;">
+      <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 24px 30px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+        <div style="text-align: left;">
+          <h3 style="font-size: 1.15rem; color: var(--text-white); margin-bottom: 4px;">Connect Directly with Engineering Teams</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">Follow live telemetry updates, open-source ROS2 packages, and supply-chain benchmarks.</p>
+        </div>
+        <div class="social-links">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="X" title="X (Twitter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M20 4l-6.768 6.768"/>
+            </svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <!-- Footer -->
+  <!-- Floating Scroll Top / Bottom Button -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll Top / Bottom" title="Scroll Top / Bottom">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </button>
+
+  <!-- Integrated Enterprise Footer -->
   <footer class="site-footer">
     <div class="section-container">
       <div class="footer-top-grid">
@@ -377,6 +469,7 @@
             <li><a href="contact.html" class="footer-link">Request Consultation</a></li>
             <li><a href="contact.html#offices" class="footer-link">Global Directory</a></li>
             <li><a href="contact.html" class="footer-link">24/7 Ops Dispatch</a></li>
+            <li><a href="contact.html" class="footer-link">Partner Portal</a></li>
           </ul>
         </div>
       </div>
@@ -393,6 +486,13 @@
           <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="X">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M20 4l-6.768 6.768"/>
+            </svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
             </svg>
           </a>
         </div>

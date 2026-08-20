@@ -61,6 +61,13 @@
 
   <!-- Fullscreen Mobile Navigation Drawer -->
   <div class="mobile-nav-drawer" id="mobileDrawer">
+    <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close Navigation Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+
     <div class="mobile-drawer-inner">
       <div class="mobile-drawer-header">
         <span class="tech-badge lime">
@@ -70,78 +77,21 @@
       </div>
 
       <ul class="mobile-nav-links">
-        <li>
-          <a href="index.html" class="mobile-nav-link active">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-              <polyline points="9 22 9 12 15 12 15 22"/>
-            </svg>
-            <span>Home</span>
-          </a>
-        </li>
-        <li>
-          <a href="solutions.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="3" y="3" width="18" height="18" rx="2"/>
-              <path d="M3 9h18M9 21V9"/>
-            </svg>
-            <span>Solutions</span>
-          </a>
-        </li>
-        <li>
-          <a href="technology.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="4" y="4" width="16" height="16" rx="2"/>
-              <rect x="9" y="9" width="6" height="6"/>
-              <line x1="9" y1="1" x2="9" y2="4"/>
-              <line x1="15" y1="1" x2="15" y2="4"/>
-              <line x1="9" y1="20" x2="9" y2="23"/>
-              <line x1="15" y1="20" x2="15" y2="23"/>
-              <line x1="20" y1="9" x2="23" y2="9"/>
-              <line x1="20" y1="14" x2="23" y2="14"/>
-              <line x1="1" y1="9" x2="4" y2="9"/>
-              <line x1="1" y1="14" x2="4" y2="14"/>
-            </svg>
-            <span>Technology</span>
-          </a>
-        </li>
-        <li>
-          <a href="operations.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10"/>
-              <line x1="2" y1="12" x2="22" y2="12"/>
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-            </svg>
-            <span>Operations</span>
-          </a>
-        </li>
-        <li>
-          <a href="insights.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="18" y1="20" x2="18" y2="10"/>
-              <line x1="12" y1="20" x2="12" y2="4"/>
-              <line x1="6" y1="20" x2="6" y2="14"/>
-            </svg>
-            <span>Insights</span>
-          </a>
-        </li>
-        <li>
-          <a href="contact.html" class="mobile-nav-link">
-            <svg class="mobile-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-            <span>Contact</span>
-          </a>
-        </li>
+        <li><a href="index.html" class="mobile-nav-link active">Home</a></li>
+        <li><a href="solutions.html" class="mobile-nav-link">Solutions</a></li>
+        <li><a href="technology.html" class="mobile-nav-link">Technology</a></li>
+        <li><a href="operations.html" class="mobile-nav-link">Operations</a></li>
+        <li><a href="insights.html" class="mobile-nav-link">Insights</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
       </ul>
 
       <div class="mobile-nav-footer">
-        <button class="btn btn-lime" data-open-modal style="width: 100%;">
-          <span>Get Started / Assessment</span>
+        <a href="contact.html" class="btn btn-primary" data-open-modal style="width: 100%;">
+          <span>Get Started</span>
           <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M4.166 10h11.668m-4.168-4.167L15.834 10l-4.168 4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
-        </button>
+        </a>
 
         <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan); margin-top: 4px;">
           24/7 PRIORITY DISPATCH: 1-888-NEXA-OPS
@@ -170,31 +120,6 @@
       </div>
     </div>
   </div>
-  </div>
-
-  <!-- Desktop Vertical Section Indicator -->
-  <nav class="section-tracker" aria-label="Section Tracker">
-    <div class="tracker-item active" data-target="hero">
-      <span class="tracker-dot"></span>
-      <span>01 // SMART WAREHOUSE</span>
-    </div>
-    <div class="tracker-item" data-target="inventory">
-      <span class="tracker-dot"></span>
-      <span>02 // INVENTORY AI</span>
-    </div>
-    <div class="tracker-item" data-target="supply-chain">
-      <span class="tracker-dot"></span>
-      <span>03 // CONNECTED FLOW</span>
-    </div>
-    <div class="tracker-item" data-target="automation">
-      <span class="tracker-dot"></span>
-      <span>04 // AUTOMATION</span>
-    </div>
-    <div class="tracker-item" data-target="operations">
-      <span class="tracker-dot"></span>
-      <span>05 // OPERATIONS CTA</span>
-    </div>
-  </nav>
 
   <main class="site-main">
 
@@ -439,57 +364,6 @@
             </div>
           </div>
 
-          <!-- Mobile Centered Flow -->
-          <div class="network-flow-mobile">
-            <div class="mobile-node-item">
-              <div>
-                <strong>01 // SUPPLIER</strong>
-                <p style="font-size: 0.75rem; color: var(--accent-lime);">Global Sourcing Node</p>
-              </div>
-              <span class="tech-badge">ORIGIN</span>
-            </div>
-            <div class="mobile-flow-arrow">↓</div>
-            <div class="mobile-node-item">
-              <div>
-                <strong>02 // PORT HUB</strong>
-                <p style="font-size: 0.75rem; color: var(--accent-cyan);">Multi-Modal Terminal</p>
-              </div>
-              <span class="tech-badge">TRANSIT</span>
-            </div>
-            <div class="mobile-flow-arrow">↓</div>
-            <div class="mobile-node-item">
-              <div>
-                <strong>03 // DISTRIBUTION</strong>
-                <p style="font-size: 0.75rem; color: var(--accent-lime);">Regional Sorting Center</p>
-              </div>
-              <span class="tech-badge">BUFFER</span>
-            </div>
-            <div class="mobile-flow-arrow">↓</div>
-            <div class="mobile-node-item">
-              <div>
-                <strong>04 // WAREHOUSE</strong>
-                <p style="font-size: 0.75rem; color: var(--accent-cyan);">Autonomous ASRS Facility</p>
-              </div>
-              <span class="tech-badge">STORAGE</span>
-            </div>
-            <div class="mobile-flow-arrow">↓</div>
-            <div class="mobile-node-item">
-              <div>
-                <strong>05 // RETAIL</strong>
-                <p style="font-size: 0.75rem; color: var(--accent-lime);">Storefront & Micro-Hub</p>
-              </div>
-              <span class="tech-badge">CROSS-DOCK</span>
-            </div>
-            <div class="mobile-flow-arrow">↓</div>
-            <div class="mobile-node-item">
-              <div>
-                <strong>06 // CUSTOMER</strong>
-                <p style="font-size: 0.75rem; color: var(--accent-cyan);">Precision Last-Mile Delivery</p>
-              </div>
-              <span class="tech-badge lime">FULFILLED</span>
-            </div>
-          </div>
-
           <div class="supply-metrics-strip">
             <div class="supply-stat-pill">
               <span class="value" data-counter="1248">1,248</span>
@@ -625,7 +499,172 @@
     </section>
 
     <!-- ==========================================================================
-         SECTION 05: FINAL CTA / OPERATIONS CONTROL & FOOTER
+         SECTION 05: DIGITAL TWIN SIMULATION ENGINE
+         ========================================================================== -->
+    <section class="full-section" id="digital-twin" style="background: radial-gradient(circle at 50% 50%, rgba(18, 32, 44, 0.4) 0%, rgba(11, 17, 23, 0.96) 80%);">
+      <div class="section-bg-image">
+        <img src="assets/img/tech-edge-sensor.jpg" alt="Digital Twin SCADA Simulation Engine">
+      </div>
+
+      <div class="section-container">
+        <div class="automation-header">
+          <div class="section-eyebrow-box">
+            <span class="tech-label lime">DIGITAL TWIN SIMULATION ENGINE</span>
+          </div>
+          <h2 class="section-title">
+            Simulate Millions of SCADA<br>
+            Scenarios in Real Time.
+          </h2>
+          <p class="section-desc" style="margin-inline: auto;">
+            Model AMR kinematics, high-velocity sorting physics, and seasonal peak volumes in virtual space before committing capital infrastructure.
+          </p>
+        </div>
+
+        <div class="automation-grid">
+          <div class="tech-module-card">
+            <div class="module-num">01 // VIRTUAL FLEETS</div>
+            <div class="module-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="12 8 8 12 12 16 16 12 12 8"/>
+              </svg>
+            </div>
+            <h3 class="module-title">Multi-AMR Physics</h3>
+            <p class="module-desc">
+              Deterministic routing algorithms simulating 500+ mobile robots simultaneously with sub-centimeter collision avoidance.
+            </p>
+          </div>
+
+          <div class="tech-module-card">
+            <div class="module-num">02 // BOTTLENECKS</div>
+            <div class="module-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+                <line x1="4" y1="22" x2="4" y2="15"/>
+              </svg>
+            </div>
+            <h3 class="module-title">Throughput Heatmaps</h3>
+            <p class="module-desc">
+              Identify conveyor convergence points, choke lanes, and picker dwell hot-spots before physical facility commissioning.
+            </p>
+          </div>
+
+          <div class="tech-module-card">
+            <div class="module-num">03 // PREDICTIVE SCADA</div>
+            <div class="module-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <h3 class="module-title">Wear & Failure Forecast</h3>
+            <p class="module-desc">
+              Neural sensors analyze continuous vibration and thermal load, flagging mechanical maintenance 200 hours in advance.
+            </p>
+          </div>
+
+          <div class="tech-module-card">
+            <div class="module-num">04 // STRESS TEST</div>
+            <div class="module-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="module-title">1M+ SKU Emulation</h3>
+            <p class="module-desc">
+              Virtual order-wave injection testing ERP and WMS latency under extreme Black Friday peak transactional volume.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 06: PROVEN ENTERPRISE ROI & BENCHMARKS
+         ========================================================================== -->
+    <section class="full-section" id="enterprise-proof" style="background: radial-gradient(circle at 50% 50%, rgba(39, 211, 232, 0.06) 0%, rgba(11, 17, 23, 0.98) 75%);">
+      <div class="section-bg-image">
+        <img src="assets/img/supply-chain-cargo-dock.jpg" alt="Automated Mega Terminals and Logistics Hub">
+      </div>
+
+      <div class="section-container">
+        <div class="automation-header">
+          <div class="section-eyebrow-box">
+            <span class="tech-label">PROVEN ENTERPRISE ROI</span>
+          </div>
+          <h2 class="section-title">
+            Engineered for Velocity.<br>
+            Validated at Global Scale.
+          </h2>
+          <p class="section-desc" style="margin-inline: auto;">
+            Leading omnichannel retailers, pharmaceutical distributors, and 3PL networks power their continuous fulfillment with NexaOS™.
+          </p>
+        </div>
+
+        <div class="solutions-grid" style="margin-bottom: 0;">
+          <div class="solution-card-detailed">
+            <div class="solution-card-img">
+              <img src="assets/img/insights-case-study.jpg" alt="Tier-1 Omnichannel E-Commerce">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-tags">
+                <span class="tech-badge">RETAIL GIANT</span>
+                <span class="tech-badge lime">+42% PICK RATE</span>
+              </div>
+              <h3 class="module-title" style="font-size: 1.15rem;">Tier-1 E-Commerce Network</h3>
+              <p class="module-desc">
+                280 AMRs deployed across 4 regional hubs, scaling peak holiday output to 410,000 daily packages with zero bottlenecking.
+              </p>
+              <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan); margin-top: auto;">
+                ACCURACY: 99.98% | PAYBACK: 11.4 MOS
+              </div>
+            </div>
+          </div>
+
+          <div class="solution-card-detailed">
+            <div class="solution-card-img">
+              <img src="assets/img/insights-pharma-coldchain.jpg" alt="Biopharma Cold-Chain Network">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-tags">
+                <span class="tech-badge">BIOPHARMA</span>
+                <span class="tech-badge lime">0.000% EXCURSION</span>
+              </div>
+              <h3 class="module-title" style="font-size: 1.15rem;">Global Cold-Chain Pharma</h3>
+              <p class="module-desc">
+                Multi-zone cryogenic automated pallet buffer maintaining uninterrupted -25°C thermal envelopes across 18 countries.
+              </p>
+              <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-lime); margin-top: auto;">
+                SLA COMPLIANCE: 100% | AUDIT: FDA/EMA
+              </div>
+            </div>
+          </div>
+
+          <div class="solution-card-detailed">
+            <div class="solution-card-img">
+              <img src="assets/img/insights-automotive-jit.jpg" alt="Automotive Mega Hub">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-tags">
+                <span class="tech-badge">AUTOMOTIVE OEM</span>
+                <span class="tech-badge lime">2,400+ AMRs</span>
+              </div>
+              <h3 class="module-title" style="font-size: 1.15rem;">Automotive Assembly Hub</h3>
+              <p class="module-desc">
+                Synchronous line-side robotic parts feeding eliminating buffer warehouse floor space and achieving 99.99% station uptime.
+              </p>
+              <div style="background: rgba(11, 17, 23, 0.7); padding: 10px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-cyan); margin-top: auto;">
+                BUFFER REDUCTION: 64% | JIT SYNC: &lt;1s
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 07: FINAL CTA / OPERATIONS CONTROL & FOOTER
          ========================================================================== -->
     <section class="full-section cta-section" id="operations">
       <div class="section-bg-image">
@@ -683,6 +722,13 @@
     </section>
 
   </main>
+
+  <!-- Floating Scroll Top / Bottom Button -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll Top / Bottom" title="Scroll Top / Bottom">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </button>
 
   <!-- Integrated Enterprise Footer -->
   <footer class="site-footer">

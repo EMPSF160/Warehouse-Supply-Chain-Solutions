@@ -18,7 +18,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initRackVisualizerSimulation();
   initEstimatorModal();
   initInnerPageTabs();
-  initSectionTracker();
+  initScrollTopBtn();
+  initFaqAccordion();
+  initGoogleMapToggle();
 });
 
 /**
@@ -52,10 +54,14 @@ function initHeaderScroll() {
 /**
  * Mobile Navigation Drawer Toggle
  */
+/**
+ * Mobile Navigation Drawer Toggle
+ */
 function initMobileNavigation() {
   const hamburgerBtn = document.querySelector('.hamburger-btn');
   const mobileDrawer = document.querySelector('.mobile-nav-drawer');
-  const mobileLinks = document.querySelectorAll('.mobile-nav-link, .mobile-nav-footer .btn');
+  const drawerCloseBtn = document.querySelector('.mobile-drawer-close');
+  const mobileLinks = document.querySelectorAll('.mobile-nav-link, .mobile-nav-footer .btn, .mobile-nav-footer a');
 
   if (!hamburgerBtn || !mobileDrawer) return;
 
@@ -64,16 +70,13 @@ function initMobileNavigation() {
     hamburgerBtn.classList.toggle('active', active);
     mobileDrawer.classList.toggle('open', active);
     document.body.style.overflow = active ? 'hidden' : '';
-
-    if (active && typeof gsap !== 'undefined') {
-      gsap.fromTo('.mobile-nav-link', 
-        { y: 20, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.4, stagger: 0.08, ease: 'power2.out', delay: 0.1 }
-      );
-    }
   }
 
   hamburgerBtn.addEventListener('click', () => toggleMenu());
+
+  if (drawerCloseBtn) {
+    drawerCloseBtn.addEventListener('click', () => toggleMenu(false));
+  }
 
   mobileLinks.forEach(link => {
     link.addEventListener('click', () => toggleMenu(false));
@@ -126,7 +129,7 @@ function initCustomCursor() {
 }
 
 /**
- * GSAP ScrollTrigger Animations & Responsive MatchMedia
+ * GSAP ScrollTrigger Animations & Responsive MatchMedia (Non-blocking & Safe)
  */
 function initGsapAnimations() {
   if (typeof gsap === 'undefined') return;
@@ -136,113 +139,28 @@ function initGsapAnimations() {
     return;
   }
 
-  const mm = gsap.matchMedia();
-
-  // Desktop (1025px+)
-  mm.add("(min-width: 1025px)", () => {
-    // Hero Entrance Sequence
-    const heroTl = gsap.timeline();
-    heroTl
-      .from('.site-header', { y: -40, opacity: 0, duration: 0.8, ease: 'power3.out' })
-      .from('.hero-eyebrow', { y: 20, opacity: 0, duration: 0.5, ease: 'power2.out' }, "-=0.4")
-      .from('.hero-heading', { y: 30, opacity: 0, duration: 0.8, ease: 'power3.out' }, "-=0.3")
-      .from('.hero-desc', { y: 20, opacity: 0, duration: 0.6, ease: 'power2.out' }, "-=0.4")
-      .from('.hero-ctas .btn', { y: 20, opacity: 0, duration: 0.5, stagger: 0.15, ease: 'power2.out' }, "-=0.3")
-      .from('.telemetry-card', { x: 40, opacity: 0, duration: 0.6, stagger: 0.15, ease: 'power2.out' }, "-=0.5")
-      .from('.section-tracker', { opacity: 0, duration: 0.6 }, "-=0.3");
-
-    // Mouse Parallax on Hero Image
-    const heroSection = document.querySelector('.hero-section');
-    const heroBgImg = document.querySelector('.hero-section .section-bg-image img');
-    if (heroSection && heroBgImg) {
-      heroSection.addEventListener('mousemove', (e) => {
-        const xPercent = (e.clientX / window.innerWidth - 0.5) * 15;
-        const yPercent = (e.clientY / window.innerHeight - 0.5) * 15;
-        gsap.to(heroBgImg, { x: xPercent, y: yPercent, duration: 1.2, ease: 'power1.out' });
-      });
-    }
-
-    // ScrollTrigger for Section 2 (Inventory Intelligence)
-    if (document.querySelector('#inventory')) {
-      gsap.timeline({
-        scrollTrigger: {
-          trigger: '#inventory',
-          start: 'top 75%',
-          toggleActions: 'play none none none'
-        }
-      })
-      .from('#inventory .section-title', { y: 30, opacity: 0, duration: 0.7, ease: 'power2.out' })
-      .from('#inventory .section-desc', { y: 20, opacity: 0, duration: 0.6, ease: 'power2.out' }, "-=0.4")
-      .from('#inventory .dashboard-box', { y: 40, opacity: 0, duration: 0.8, ease: 'power3.out' }, "-=0.4")
-      .from('#inventory .metric-stat-card', { scale: 0.9, opacity: 0, stagger: 0.1, duration: 0.5, ease: 'back.out(1.4)' }, "-=0.4");
-    }
-
-    // ScrollTrigger for Section 3 (Supply Chain Flow)
-    if (document.querySelector('#supply-chain')) {
-      gsap.timeline({
-        scrollTrigger: {
-          trigger: '#supply-chain',
-          start: 'top 75%',
-          toggleActions: 'play none none none'
-        }
-      })
-      .from('#supply-chain .section-title', { y: 30, opacity: 0, duration: 0.7, ease: 'power2.out' })
-      .from('#supply-chain .network-node-card', { y: 30, opacity: 0, stagger: 0.12, duration: 0.6, ease: 'back.out(1.2)' }, "-=0.3")
-      .from('#supply-chain .supply-stat-pill', { y: 20, opacity: 0, stagger: 0.08, duration: 0.5, ease: 'power2.out' }, "-=0.2");
-    }
-
-    // ScrollTrigger for Section 4 (Automation Modules)
-    if (document.querySelector('#automation')) {
-      gsap.timeline({
-        scrollTrigger: {
-          trigger: '#automation',
-          start: 'top 75%',
-          toggleActions: 'play none none none'
-        }
-      })
-      .from('#automation .section-title', { y: 30, opacity: 0, duration: 0.7, ease: 'power2.out' })
-      .from('#automation .tech-module-card', { y: 40, opacity: 0, stagger: 0.15, duration: 0.7, ease: 'power2.out' }, "-=0.3");
-    }
-
-    // ScrollTrigger for Section 5 (Operations CTA)
-    if (document.querySelector('#operations')) {
-      gsap.timeline({
-        scrollTrigger: {
-          trigger: '#operations',
-          start: 'top 75%',
-          toggleActions: 'play none none none'
-        }
-      })
-      .from('#operations .cta-heading', { y: 30, opacity: 0, duration: 0.7, ease: 'power2.out' })
-      .from('#operations .operations-dashboard-strip', { scale: 0.95, opacity: 0, duration: 0.8, ease: 'power3.out' }, "-=0.3");
-    }
-  });
-
-  // Mobile / Tablet (< 1025px) - Light, non-intrusive animations
-  mm.add("(max-width: 1024px)", () => {
-    gsap.from('.hero-heading, .hero-desc, .hero-ctas', {
-      y: 20,
-      opacity: 0,
-      stagger: 0.15,
-      duration: 0.7,
-      ease: 'power2.out'
+  // Mouse Parallax on Hero Image
+  const heroSection = document.querySelector('.hero-section');
+  const heroBgImg = document.querySelector('.hero-section .section-bg-image img');
+  if (heroSection && heroBgImg) {
+    heroSection.addEventListener('mousemove', (e) => {
+      const xPercent = (e.clientX / window.innerWidth - 0.5) * 15;
+      const yPercent = (e.clientY / window.innerHeight - 0.5) * 15;
+      gsap.to(heroBgImg, { x: xPercent, y: yPercent, duration: 1.2, ease: 'power1.out' });
     });
+  }
 
-    gsap.utils.toArray('.full-section').forEach(sec => {
-      gsap.from(sec.querySelectorAll('.section-title, .tech-module-card, .dashboard-box, .mobile-node-item'), {
-        scrollTrigger: {
-          trigger: sec,
-          start: 'top 85%',
-          toggleActions: 'play none none none'
-        },
-        y: 20,
-        opacity: 0,
-        stagger: 0.1,
-        duration: 0.5,
-        ease: 'power2.out'
-      });
-    });
-  });
+  // Safe Hero animation that never permanently hides content
+  if (window.innerWidth > 1024) {
+    gsap.fromTo('.hero-content', 
+      { y: 25, opacity: 0 }, 
+      { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }
+    );
+    gsap.fromTo('.telemetry-card', 
+      { x: 30, opacity: 0 }, 
+      { x: 0, opacity: 1, duration: 0.6, stagger: 0.12, ease: 'power2.out', delay: 0.2 }
+    );
+  }
 }
 
 /**
@@ -335,44 +253,7 @@ function initRackVisualizerSimulation() {
   }, 1400);
 }
 
-/**
- * Section Tracker Active Indicator & Smooth Jump
- */
-function initSectionTracker() {
-  const trackerItems = document.querySelectorAll('.tracker-item');
-  const sections = document.querySelectorAll('.full-section');
-  if (!trackerItems.length || !sections.length) return;
 
-  window.addEventListener('scroll', () => {
-    let current = '';
-    const scrollPos = window.scrollY + window.innerHeight / 3;
-
-    sections.forEach(section => {
-      const sectionTop = section.offsetTop;
-      const sectionHeight = section.offsetHeight;
-      if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
-        current = section.getAttribute('id');
-      }
-    });
-
-    trackerItems.forEach(item => {
-      item.classList.remove('active');
-      if (item.getAttribute('data-target') === current) {
-        item.classList.add('active');
-      }
-    });
-  }, { passive: true });
-
-  trackerItems.forEach(item => {
-    item.addEventListener('click', () => {
-      const targetId = item.getAttribute('data-target');
-      const targetSection = document.getElementById(targetId);
-      if (targetSection) {
-        targetSection.scrollIntoView({ behavior: 'smooth' });
-      }
-    });
-  });
-}
 
 /**
  * Interactive Estimator & Consultation Modal
@@ -457,3 +338,73 @@ function initInnerPageTabs() {
     });
   });
 }
+
+/**
+ * Floating Bidirectional Top-to-Bottom / Scroll-to-Top Button
+ */
+function initScrollTopBtn() {
+  const btn = document.querySelector('#scrollTopBtn');
+  if (!btn) return;
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      btn.classList.add('scrolled-down');
+      btn.setAttribute('title', 'Scroll to Top');
+      btn.setAttribute('aria-label', 'Scroll to Top');
+    } else {
+      btn.classList.remove('scrolled-down');
+      btn.setAttribute('title', 'Scroll to Bottom');
+      btn.setAttribute('aria-label', 'Scroll to Bottom');
+    }
+  }, { passive: true });
+
+  btn.addEventListener('click', () => {
+    if (window.scrollY > 300) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+    }
+  });
+}
+
+/**
+ * FAQ Accordion Toggle Interaction
+ */
+function initFaqAccordion() {
+  const faqItems = document.querySelectorAll('.faq-item');
+  if (!faqItems.length) return;
+
+  faqItems.forEach(item => {
+    const questionBtn = item.querySelector('.faq-question');
+    if (!questionBtn) return;
+
+    questionBtn.addEventListener('click', () => {
+      const isActive = item.classList.contains('active');
+      faqItems.forEach(i => i.classList.remove('active'));
+      if (!isActive) {
+        item.classList.add('active');
+      }
+    });
+  });
+}
+
+/**
+ * Google Map Location Switcher
+ */
+function initGoogleMapToggle() {
+  const mapBtns = document.querySelectorAll('.map-toggle-btn');
+  const iframe = document.querySelector('#googleMapIframe');
+  if (!mapBtns.length || !iframe) return;
+
+  mapBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      mapBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const src = btn.getAttribute('data-map-src');
+      if (src) {
+        iframe.src = src;
+      }
+    });
+  });
+}
+
