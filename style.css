@@ -617,13 +617,12 @@ img {
 
 .full-section {
   width: 100%;
-  min-height: 100vh;
-  min-height: 100svh;
+  min-height: auto;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
-  padding: 100px 0 60px;
+  padding: 60px 0;
   overflow: hidden;
 }
 
@@ -690,6 +689,12 @@ img {
   position: relative;
   display: flex;
   align-items: center;
+  padding-top: 130px;
+  padding-bottom: 40px;
+}
+
+#inventory {
+  padding-top: 40px;
 }
 
 .hero-grid {
@@ -2058,6 +2063,13 @@ img {
 
 /* 1024px Breakpoint (Tablet Mode & iPad Pro) */
 @media (max-width: 1024px) {
+  .site-header {
+    padding: 14px 0;
+    background: rgba(11, 17, 23, 0.92);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
   .desktop-nav {
     display: none !important;
   }
@@ -2092,7 +2104,7 @@ img {
   }
 
   .hero-section {
-    padding-top: 75px;
+    padding-top: 125px !important;
     padding-bottom: 30px;
   }
 
@@ -2163,13 +2175,27 @@ img {
     width: 100%;
   }
 
-  /* Solutions page: 2 columns in tab view, last (9th) card centered */
+  /* Solutions & Operations cards grid: 2 columns in tab view, last card centered only if odd total */
   .solutions-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
 
-  .solutions-grid .solution-card-detailed:last-child {
+  .solution-card-detailed {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .solution-card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+  }
+
+  .solutions-grid .solution-card-detailed:last-child:nth-child(odd) {
     grid-column: 1 / -1;
     max-width: 440px;
     width: 100%;
@@ -2268,6 +2294,11 @@ img {
 
 /* Tablet (768px to 912px) */
 @media (max-width: 912px) {
+  .hero-section {
+    padding-top: 115px;
+    padding-bottom: 30px;
+  }
+
   .full-section {
     padding: 44px 0 24px;
     height: auto;
@@ -2306,6 +2337,18 @@ img {
 
 /* Mobile Breakpoints (320px to 767px) */
 @media (max-width: 767px) {
+  .site-header {
+    padding: 12px 0;
+    background: rgba(11, 17, 23, 0.95);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .hero-section {
+    padding-top: 125px !important;
+    padding-bottom: 25px;
+  }
+
   .full-section {
     padding: 38px 0 20px;
     height: auto;
@@ -2368,7 +2411,7 @@ img {
     margin-inline: auto;
   }
 
-  .solutions-grid .solution-card-detailed:last-child,
+  .solutions-grid .solution-card-detailed:last-child:nth-child(odd),
   .insights-grid .solution-card-detailed:nth-child(5) {
     grid-column: auto;
     max-width: 100%;
